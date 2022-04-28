@@ -1,4 +1,6 @@
-One thing that is important to realize when working with pipelines is that you need to avoid putting sensitive information about Azure Synapse inside your pipelines. A good example of what you should not do can be found in my post '[Keep your Azure Synapse secrets secret in Azure DevOps](https://www.kevinrchant.com/2022/04/25/keep-your-azure-synapse-secrets-secret-in-azure-devops/)'.
+One thing that is important to realize when working with pipelines is that you need to avoid putting sensitive information about Azure Synapse inside your pipelines. 
+
+A good example of how somebody can accidentally expose sensitive information can be found in my post '[Keep your Azure Synapse secrets secret in Azure DevOps](https://www.kevinrchant.com/2022/04/25/keep-your-azure-synapse-secrets-secret-in-azure-devops/)'.
 
 In reality, there are a various ways you can keep sensitive information secure when working with pipelines within the Azure Pipelines service in Azure DevOps. Including the below methods:
 
